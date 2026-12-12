@@ -1,0 +1,30 @@
+.site-header {
+  @include container;
+  padding-top: double($space);
+  padding-bottom: $space;
+}
+
+.container {
+  @include container;
+  display: grid;
+  grid-template-columns: 250px 1fr; // Слева фильтры, справа карточки
+  gap: $space;
+  align-items: start;
+
+  // Медиазапрос (Шаг 13 из ТЗ)
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr; // На мобильных фильтры сверху
+  }
+}
+
+.filters {
+  background: $surface;
+  padding: $space;
+  border-radius: $radius;
+}
+
+.site-footer {
+  @include container;
+  text-align: center;
+  padding: $space 0;
+}
