@@ -1,0 +1,30 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.filters {
+  background-color: $color-surface;
+  padding: $space-md;
+  border-radius: $radius;
+  border: 1px solid $color-border;
+}
+
+.card {
+  @include card-style; // Применяем миксин
+
+  &__title {
+    font-size: 1.1rem;
+    margin: 0 0 $space-sm 0;
+  }
+
+  &__meta {
+    color: #667085;
+    font-size: 0.9rem;
+  }
+
+    &__price {
+    font-weight: bold;
+    color: $color-accent;
+    // Применяем функцию double() к радиусу (14px * 2 = 28px)
+    margin-top: double($radius); 
+  }
+}

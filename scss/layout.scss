@@ -1,30 +1,25 @@
-.site-header {
-  @include container;
-  padding-top: double($space);
-  padding-bottom: $space;
-}
+@use 'variables' as *;
 
 .container {
-  @include container;
-  display: grid;
-  grid-template-columns: 250px 1fr; // Слева фильтры, справа карточки
-  gap: $space;
-  align-items: start;
+  max-width: $container-width;
+  margin: 0 auto;
+  padding: 0 $space-md;
+}
 
-  // Медиазапрос (Шаг 13 из ТЗ)
+.catalog-layout {
+  display: grid;
+  grid-template-columns: 250px 1fr; // Фильтры слева, каталог справа
+  gap: $space-lg;
+  margin-top: $space-lg;
+
+  // Вложенность до 3 уровней (ТЗ пункт 8)
   @media (max-width: 768px) {
-    grid-template-columns: 1fr; // На мобильных фильтры сверху
+    grid-template-columns: 1fr; // На мобилках фильтры встают наверх
   }
 }
 
-.filters {
-  background: $surface;
-  padding: $space;
-  border-radius: $radius;
-}
-
-.site-footer {
-  @include container;
-  text-align: center;
-  padding: $space 0;
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: $space-md;
 }

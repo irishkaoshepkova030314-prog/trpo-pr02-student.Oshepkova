@@ -2,58 +2,176 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Каталог учебных курсов</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог учебных товаров</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <h1>Каталог курсов</h1>
+
+  <header class="site-header container">
+    <h1>Каталог учебных товаров</h1>
   </header>
 
-  <main class="container">
-    <!-- Панель фильтров (слева) -->
+  <main class="container catalog-layout">
+    
+    <!-- Панель фильтров (Слева) -->
     <aside class="filters">
       <h2>Фильтры</h2>
-      <label><input type="checkbox" checked> Все категории</label>
-      <label><input type="checkbox"> Программирование</label>
-      <label><input type="checkbox"> Дизайн</label>
+      <form>
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Категория</label>
+          <select style="width: 100%; padding: 0.5rem;">
+            <option value="">Все категории</option>
+            <option value="books">Книги</option>
+            <option value="courses">Курсы</option>
+            <option value="tools">Инструменты</option>
+          </select>
+        </div>
+        <div>
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Цена до</label>
+          <input type="number" placeholder="Например, 1000" style="width: 100%; padding: 0.5rem;">
+        </div>
+      </form>
     </aside>
 
-    <!-- Область карточек (справа) -->
-    <section class="catalog">
-      <div class="catalog__grid">
-        <!-- Сюда вставим 12 карточек -->
-        <article class="card">
-          <img src="dataset/assets/product-01.svg" alt="Курс 1" class="card__image">
-          <h3 class="card__title">Название курса 1</h3>
-          <p class="card__meta">Категория: Программирование</p>
-          <span class="card__price">1200 ₽</span>
-        </article>
-        <1;Учебный товар 1;Книги;575;4.0
-2;Учебный товар 2;Курсы;660;4.2
-3;Учебный товар 3;Инструменты;745;4.4
-4;Учебный товар 4;Книги;830;4.6
-5;Учебный товар 5;Курсы;915;4.8
-6;Учебный товар 6;Инструменты;1000;3.8
-7;Учебный товар 7;Книги;1085;4.0
-8;Учебный товар 8;Курсы;1170;4.2
-9;Учебный товар 9;Инструменты;1255;4.4
-10;Учебный товар 10;Книги;1340;4.6
-11;Учебный товар 11;Курсы;1425;4.8
-12;Учебный товар 12;Инструменты;1510;3.8
-13;Учебный товар 13;Книги;1595;4.0
-14;Учебный товар 14;Курсы;1680;4.2
-15;Учебный товар 15;Инструменты;1765;4.4
-16;Учебный товар 16;Книги;1850;4.6
-17;Учебный товар 17;Курсы;1935;4.8
-18;Учебный товар 18;Инструменты;2020;3.8>
-      </div>
+    <!-- Сетка карточек (Справа) -->
+    <section class="catalog-grid">
+      
+      <!-- Карточки 1-18 (данные из catalog.csv) -->
+      
+      <article class="card">
+        <img src="dataset/product-01.svg" alt="Учебный товар 1">
+        <h3 class="card__title">Учебный товар 1</h3>
+        <p class="card__meta">Категория: Книги | Рейтинг: 4.0</p>
+        <p class="card__price">575 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-02.svg" alt="Учебный товар 2">
+        <h3 class="card__title">Учебный товар 2</h3>
+        <p class="card__meta">Категория: Курсы | Рейтинг: 4.2</p>
+        <p class="card__price">660 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-03.svg" alt="Учебный товар 3">
+        <h3 class="card__title">Учебный товар 3</h3>
+        <p class="card__meta">Категория: Инструменты | Рейтинг: 4.4</p>
+        <p class="card__price">745 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-01.svg" alt="Учебный товар 4">
+        <h3 class="card__title">Учебный товар 4</h3>
+        <p class="card__meta">Категория: Книги | Рейтинг: 4.6</p>
+        <p class="card__price">830 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-02.svg" alt="Учебный товар 5">
+        <h3 class="card__title">Учебный товар 5</h3>
+        <p class="card__meta">Категория: Курсы | Рейтинг: 4.8</p>
+        <p class="card__price">915 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-03.svg" alt="Учебный товар 6">
+        <h3 class="card__title">Учебный товар 6</h3>
+        <p class="card__meta">Категория: Инструменты | Рейтинг: 3.8</p>
+        <p class="card__price">1000 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-01.svg" alt="Учебный товар 7">
+        <h3 class="card__title">Учебный товар 7</h3>
+        <p class="card__meta">Категория: Книги | Рейтинг: 4.0</p>
+        <p class="card__price">1085 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-02.svg" alt="Учебный товар 8">
+        <h3 class="card__title">Учебный товар 8</h3>
+        <p class="card__meta">Категория: Курсы | Рейтинг: 4.2</p>
+        <p class="card__price">1170 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-03.svg" alt="Учебный товар 9">
+        <h3 class="card__title">Учебный товар 9</h3>
+        <p class="card__meta">Категория: Инструменты | Рейтинг: 4.4</p>
+        <p class="card__price">1255 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-01.svg" alt="Учебный товар 10">
+        <h3 class="card__title">Учебный товар 10</h3>
+        <p class="card__meta">Категория: Книги | Рейтинг: 4.6</p>
+        <p class="card__price">1340 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-02.svg" alt="Учебный товар 11">
+        <h3 class="card__title">Учебный товар 11</h3>
+        <p class="card__meta">Категория: Курсы | Рейтинг: 4.8</p>
+        <p class="card__price">1425 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-03.svg" alt="Учебный товар 12">
+        <h3 class="card__title">Учебный товар 12</h3>
+        <p class="card__meta">Категория: Инструменты | Рейтинг: 3.8</p>
+        <p class="card__price">1510 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-01.svg" alt="Учебный товар 13">
+        <h3 class="card__title">Учебный товар 13</h3>
+        <p class="card__meta">Категория: Книги | Рейтинг: 4.0</p>
+        <p class="card__price">1595 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-02.svg" alt="Учебный товар 14">
+        <h3 class="card__title">Учебный товар 14</h3>
+        <p class="card__meta">Категория: Курсы | Рейтинг: 4.2</p>
+        <p class="card__price">1680 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-03.svg" alt="Учебный товар 15">
+        <h3 class="card__title">Учебный товар 15</h3>
+        <p class="card__meta">Категория: Инструменты | Рейтинг: 4.4</p>
+        <p class="card__price">1765 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-01.svg" alt="Учебный товар 16">
+        <h3 class="card__title">Учебный товар 16</h3>
+        <p class="card__meta">Категория: Книги | Рейтинг: 4.6</p>
+        <p class="card__price">1850 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-02.svg" alt="Учебный товар 17">
+        <h3 class="card__title">Учебный товар 17</h3>
+        <p class="card__meta">Категория: Курсы | Рейтинг: 4.8</p>
+        <p class="card__price">1935 ₽</p>
+      </article>
+
+      <article class="card">
+        <img src="dataset/product-03.svg" alt="Учебный товар 18">
+        <h3 class="card__title">Учебный товар 18</h3>
+        <p class="card__meta">Категория: Инструменты | Рейтинг: 3.8</p>
+        <p class="card__price">2020 ₽</p>
+      </article>
+
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>© 2026 Каталог курсов</p>
+  <footer class="container" style="text-align: center; padding: 2rem 0; color: #667085;">
+    <p>© 2026 Каталог учебных товаров</p>
   </footer>
+
 </body>
 </html>

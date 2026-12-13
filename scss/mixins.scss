@@ -1,0 +1,19 @@
+@use 'variables' as *;
+
+@mixin card-style {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius;
+  padding: $space-md;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+}
+
+// SCSS-функция (ТЗ пункт 10)
+@function double($number) {
+  @return $number * 2;
+}

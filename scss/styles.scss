@@ -1,4 +1,5 @@
-@import 'variables';
-@import 'base';
-@import 'layout';
-@import 'components/card'; 
+@use 'variables';
+@use 'mixins';
+@use 'base';
+@use 'layout';
+@use 'components';

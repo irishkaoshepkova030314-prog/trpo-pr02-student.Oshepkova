@@ -1,0 +1,14 @@
+// Данные перенесены из dataset/theme.json
+$color-bg: #f5f7fb;
+$color-surface: #ffffff;
+$color-text: #1f2937;
+$color-accent: #315efb;
+$color-border: #e0e0e0; // Этого нет в JSON, но нужен для рамок карточек
+
+// В theme.json space: 16 и radius: 14. Добавляем px для CSS
+$space-md: 16px;
+$space-lg: 32px; // 32px — это 2 * 16px (для крупных отступов)
+$space-sm: 8px;  // 8px — это 16px / 2 (для мелких отступов)
+$radius: 14px;
+
+$container-width: 1200px;
